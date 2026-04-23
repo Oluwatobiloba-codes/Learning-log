@@ -1,2 +1,11 @@
-# Learning-log
-Computer Science graduate (OND) | Mobile Device Repair Technician | Aspiring Web Developer Focused on using technology and practical skills to solve real-world problems in my community.
+# Small Business Website Project
+
+A simple website built to practice web development skills and simulate a business landing page.
+
+## Skills Practiced
+- HTML structure
+- CSS styling
+- Responsive layout basics
+
+## Goal
+To improve my frontend development skills and build real-world digital solutions for small businesses.
